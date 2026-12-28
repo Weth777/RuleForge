@@ -1,32 +1,94 @@
 # RuleForge
 # Zillaweth
+# RuleForge App
 
-Bu proje, **Zillaweth** adına hazırlanan ve herhangi bir alan adı (domain) satın alınmadan doğrudan web üzerinden paylaşılabilen tek dosyalı / temel HTML çalışmasıdır.
+RuleForge App, Discord sunucuları için kural ve duyuru hazırlama aracıdır. ZillaWeth tarafından geliştirildi.
 
-## Neden `index.html`?
+## Ben kimim?
 
-Web tarayıcıları ve statik yayın servisleri bir klasöre veya adrese girildiğinde varsayılan başlangıç dosyası olarak **`index.html`** dosyasını arar. Dosya adının `index.html` olması sayesinde bağlantı açıldığında sayfa ekstra bir dosya adı yazmaya gerek kalmadan doğrudan yüklenir.
+Merhaba, ben ZillaWeth. RuleForge App'i tasarlayan ve geliştiren kişiyim.
 
-## Neden Domain (Alan Adı) Yok?
+Discord sunucularında kuralların okunaklı ve düzenli durmasını önemsiyorum. Uzun bir metni sıfırdan yazıp biçimlendirmekle uğraşmak yerine herkesin birkaç dakikada toparlayabileceği bir araç olsun istedim.
 
-Proje henüz başlangıç/gelişim aşamasında olduğu ve hızlı paylaşım önceliklendirildiği için özel bir alan adı (`zillaweth.com` vb.) kullanılmamıştır. Bunun yerine ücretsiz barındırma ve dosya paylaşım yöntemleri tercih edilerek proje masrafsız ve hızlı şekilde erişilebilir hale getirilmiştir.
+RuleForge benim için bitmiş bir iş değil. Kullandıkça eksiklerini görüyor, yeni özellikler ekliyorum. Bir fikrin ya da takıldığın bir yer olursa Discord'dan yazman yeterli.
 
-## Amacı
+## Amaç
 
-* **Zillaweth** kimliği/projesi için hızlı bir başlangıç noktası oluşturmak.
-* Dosyayı veya içeriği ek kurulum gerektirmeden kolayca paylaşmak ve test etmek.
-* Gelişim ilerledikçe yeni özellikler, düzenlemeler ve içerikler eklemek için temel bir yapı sunmak.
+Sunucu kurarken en çok zaman alan işlerden biri, düzgün görünen bir kural metni yazmak. RuleForge bunu kısaltmak için yapıldı: şablon seç, kendine göre düzenle, önizle, Discord'a yapıştır.
 
-## Gelişim Süreci
+Kod ya da bot bilgisi gerekmez. Yeni sunucu açanlar, yetkili ekipler ve topluluk yöneticileri için düşünüldü.
 
-Bu çalışma tek seferde bitmiş sabit bir ürün değil, iteratif (adım adım gelişen) bir süreç olarak ilerlemektedir:
+## Özellikler
 
-1. **İlk Sürüm:** Temel yapının ve `index.html` dosyasının oluşturulup paylaşılabilir hale getirilmesi.
-2. **Geliştirme ve Düzenleme:** İhtiyaçlara göre içerik, tasarım ve işlevselliğin güncellenmesi.
-3. **İleriki Adımlar:** Proje olgunlaştıkça yeni bölümler, ek dosyalar ve istenirse ileride özel alan adı (domain) bağlantısı eklenmesi.
+- Canlı önizlemeli embed oluşturucu
+- Hazır şablonlar ve kategorili kural listesi
+- Ceza tablosu ve yaptırım seçenekleri
+- Yazı biçimlendirme, yazı tipleri ve hazır ifadeler
+- Mesaj metni veya JSON olarak kopyalama, yedek alma
+- Metin, renk, zaman etiketi ve çekiliş araçları
+- Kısa molalar için oyun merkezi ve kar efekti
+- Türkçe ve İngilizce arayüz, tema rengi seçimi
 
-## Kullanım ve Paylaşım
+## Nasıl kullanılır?
 
-* **Görüntüleme:** `index.html` dosyasını herhangi bir modern web tarayıcısında açabilir veya yayınlanan bağlantı üzerinden inceleyebilirsiniz.
-* **İndirme:** GitHub üzerindeki depo veya sürüm (Release) bağlantısı aracılığıyla doğrudan indirebilirsiniz.
-* Thank You For Dowlnads
+1. Bir şablon seç ya da boş başla.
+2. Başlığı, açıklamayı ve kuralları düzenle.
+3. Önizlemeden kontrol et.
+4. Metni veya JSON'u kopyalayıp Discord'da kullan.
+
+## Sık Sorulan Sorular
+
+### RuleForge ücretli mi?
+
+Hayır, ücretsizdir.
+
+### Discord'un resmi bir ürünü mü?
+
+Hayır. Bağımsız bir projedir, Discord ile resmi bağlantısı yoktur.
+
+### Mesajı sunucuma kendisi mi gönderiyor?
+
+Hayır. Metni veya JSON'u kopyalarsın; kendin yapıştırır ya da kendi botun veya webhook'unla gönderirsin.
+
+### Embed görünümünü düz mesaj olarak yapıştırabilir miyim?
+
+Hayır. Renkli kutu görünümü yalnızca bot veya webhook ile gönderilir. Elle yapıştıracaksan mesaj metni seçeneğini kullan.
+
+### Taslaklarım nerede saklanıyor?
+
+Yalnızca kendi tarayıcında. Tarayıcı verisini silersen kaybolur, önemli olanların yedeğini indir.
+
+### Hesabım başka cihazda da açılır mı?
+
+Hayır. Hesap yereldir. Taslaklarını taşımak için yedek al ve diğer cihazda yükle.
+
+### Karakter sınırları neler?
+
+Başlık 256, açıklama 4096, alan metni 1024, embed toplamı 6000. Düz mesaj 2000 karakterdir.
+
+### Telefonda kullanılır mı?
+
+Evet, ekran küçülünce menü üste geçer.
+
+### Hata buldum ya da önerim var.
+
+Discord sunucumuza yaz: discord.gg/xv89JAXqgK
+
+## İletişim
+
+- Geliştirici: **ZillaWeth**
+- Discord: https://discord.gg/xv89JAXqgK
+
+---
+
+## English
+
+RuleForge App is a tool for writing rules and announcements for Discord servers. It is developed by ZillaWeth.
+
+Hi, I'm ZillaWeth. I design and develop RuleForge App.
+
+I care about rules on Discord servers being tidy and easy to read. I wanted a tool that lets anyone put them together in a few minutes instead of writing and formatting long text from scratch.
+Thank you for dowlands
+
+
+Writing a tidy set of rules is one of the slowest parts of setting up a server. RuleForge makes it shorter: pick a template, adjust it, preview it, paste it into Discord.
